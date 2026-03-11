@@ -1,0 +1,6 @@
+id,nombre,apellido,email,telefono,rol,fecha_registro,activo
+1,Juan,Pérez,juan.perez@example.com,5551234567,admin,2026-01-15,true
+2,Ana,García,ana.garcia@example.com,5559876543,usuario,2026-01-18,true
+3,Carlos,López,carlos.lopez@example.com,5552223344,usuario,2026-02-01,false
+4,María,Ramírez,maria.ramirez@example.com,5556677889,editor,2026-02-10,true
+5,Pedro,Sánchez,pedro.sanchez@example.com,5554441122,usuario,2026-02-20,true
